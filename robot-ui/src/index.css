@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.logo-script {
+  font-family: "Pacifico", cursive;
+}
+
+.animate-tb-float {
+  animation: tbFloat 6s ease-in-out infinite;
+}
+
+@keyframes tbFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+/* Dribbble-ish marquee */
+.tb-marquee {
+  overflow: hidden;
+}
+
+.tb-marquee:hover .tb-marquee-track {
+  animation-play-state: paused;
+}
+
+.tb-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: tbMarqueeLeft 26s linear infinite;
+}
+
+.tb-marquee-item {
+  width: 340px;
+  flex: 0 0 auto;
+}
+
+@keyframes tbMarqueeLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+

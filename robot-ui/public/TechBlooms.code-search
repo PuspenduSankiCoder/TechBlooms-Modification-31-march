@@ -1,0 +1,11 @@
+# Query: Dribbble
+
+6 results - 1 file
+
+public\index.html:
+  828:     // Modal management and connected login/signup pages exactly as per TechBlooms screenshots
+  847:             <div class="logo-auth">⚽ TechBlooms</div>
+  849:                 <h1>Welcome to TechBlooms</h1>
+  892:             alert("🔐 Google OAuth flow — connecting to TechBlooms (demo).");
+  905:                         alert(`🎉 Welcome! You're joining TechBlooms with ${email}.`);
+  956:     console.log("TechBlooms fully loaded — login & signup pages hyperlinked via modal, matching TechBlooms screenshots.");

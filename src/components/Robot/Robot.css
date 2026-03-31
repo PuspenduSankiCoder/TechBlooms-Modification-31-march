@@ -1,0 +1,138 @@
+body {
+  background: linear-gradient(135deg, #1a1a1a, #2c3e50);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main Robot */
+.robot {
+  position: relative;
+  width: 200px;
+}
+
+/* Head */
+.head {
+  width: 180px;
+  height: 140px;
+  background: #e6e6e6;
+  border-radius: 20px;
+  position: relative;
+  margin: auto;
+}
+
+/* Face */
+.face {
+  width: 140px;
+  height: 90px;
+  background: #0d1b2a;
+  border-radius: 20px;
+  margin: 20px auto;
+  position: relative;
+}
+
+/* Eyes */
+.eyes {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 20px;
+}
+
+.eyes span {
+  width: 20px;
+  height: 20px;
+  background: #00cfff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #00cfff;
+}
+
+/* Smile */
+.smile {
+  width: 40px;
+  height: 10px;
+  border-bottom: 3px solid #00cfff;
+  border-radius: 50%;
+  margin: 10px auto;
+}
+
+/* Antenna */
+.antenna {
+  width: 4px;
+  height: 40px;
+  background: #00cfff;
+  position: absolute;
+  top: -40px;
+  right: 30px;
+}
+
+.antenna::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #00cfff;
+  border-radius: 50%;
+  position: absolute;
+  top: -10px;
+  left: -3px;
+}
+
+/* Body */
+.body {
+  width: 140px;
+  height: 120px;
+  background: #e6e6e6;
+  border-radius: 20px;
+  margin: 10px auto;
+  position: relative;
+}
+
+/* Core */
+.core {
+  width: 40px;
+  height: 40px;
+  background: #00cfff;
+  border-radius: 50%;
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 15px #00cfff;
+}
+
+/* Arms */
+.arms {
+  position: absolute;
+  top: 120px;
+  width: 100%;
+}
+
+.arm {
+  width: 20px;
+  height: 80px;
+  background: #e6e6e6;
+  position: absolute;
+  border-radius: 10px;
+}
+
+.arm.left {
+  left: -25px;
+}
+
+.arm.right {
+  right: -25px;
+}
+
+/* Legs */
+.legs {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.leg {
+  width: 30px;
+  height: 60px;
+  background: #e6e6e6;
+  border-radius: 10px;
+}
